@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Closures</h1>
+    <script>
+        function outer(){
+            var a = 10;
+            function inner(){
+                var b = 20;
+                function inner2(){
+                    console.log(a)
+                    console.log(b)
+                }
+                inner2()
+            }
+            inner()
+            console.log(a);
+        }
+        outer()
+    </script>
+</body>
+</html>
